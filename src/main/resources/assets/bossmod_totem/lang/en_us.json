@@ -1,0 +1,9 @@
+{
+  "item.bossmod_totem.totem_oscuro_boss": "Dark Boss Totem",
+  "item.bossmod_totem.bloque_neblina": "Fog Emitter (16 Block Radius)",
+  "block.bossmod_totem.bloque_neblina": "Fog Emitter (16 Block Radius)",
+  "item.bossmod_totem.tirachinas_normal": "Slingshot",
+  "item.bossmod_totem.bolitas_piedra": "Stone Pellets",
+  "entity.bossmod_totem.bolita_piedra": "Stone Pellet",
+  "itemGroup.bossmod_totem.custom_items": "BossMod - Custom Items"
+}

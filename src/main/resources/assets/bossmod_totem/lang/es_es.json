@@ -1,0 +1,9 @@
+{
+  "item.bossmod_totem.totem_oscuro_boss": "Tótem Oscuro del Boss",
+  "item.bossmod_totem.bloque_neblina": "Neblina (Radio 16)",
+  "block.bossmod_totem.bloque_neblina": "Neblina (Radio 16)",
+  "item.bossmod_totem.tirachinas_normal": "Tirachinas",
+  "item.bossmod_totem.bolitas_piedra": "Bolitas de Piedra",
+  "entity.bossmod_totem.bolita_piedra": "Bolita de Piedra",
+  "itemGroup.bossmod_totem.custom_items": "BossMod - Objetos Custom"
+}

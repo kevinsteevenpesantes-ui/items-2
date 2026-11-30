@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "bossmod_totem",
+  "version": "${version}",
+  "name": "BossMod Items",
+  "description": "Totem Oscuro, Neblina (radio 16) y Tirachinas con bolitas de piedra para Fabric 1.21.4.",
+  "authors": [
+    "BossMod"
+  ],
+  "license": "MIT",
+  "icon": "assets/bossmod_totem/textures/item/totem_oscuro_boss.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.bossmod.totem.TotemOscuroMod"
+    ],
+    "client": [
+      "com.bossmod.totem.client.TotemOscuroClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
